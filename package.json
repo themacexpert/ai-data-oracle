@@ -1,0 +1,20 @@
+{
+  "name": "ai-data-oracle",
+  "version": "1.0.0",
+  "description": "AI Data Oracle - A Solidity smart contract that stores AI-generated data on-chain via kluster.ai",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "lint:sol": "hardhat check"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "ethers": "^6.13.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  }
+}
